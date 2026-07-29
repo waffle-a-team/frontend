@@ -4,7 +4,17 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>frontend</title>
+    <meta
+      name="description"
+      content="Production-ready React 19 frontend scaffold with TanStack Router, Zustand, Tailwind CSS, and Ky."
+    />
+    <script>
+      try {
+        const value = JSON.parse(localStorage.getItem('frontend-app') || '{}')
+        if (value.state?.theme === 'dark') document.documentElement.classList.add('dark')
+      } catch {}
+    </script>
+    <title>Frontend Kit</title>
   </head>
   <body>
     <div id="root"></div>
